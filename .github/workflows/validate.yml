@@ -6,13 +6,13 @@ jobs:
 
         steps:
         - name: get-repo-code
-          uses: actions/checkout@4
+          uses: actions/checkout@7
 
         - name: validate html file
           run: test -f html.index
 
-        - name: validate html file
-          run: test -f html.index
+        - name: validate js file
+          run: test -f script.js
 
 
           
