@@ -1,8 +1,12 @@
 name: Jobs Test
-on: push
+on: 
+  workflow_run:
+  workflows: [First Workflow]
 jobs:
     validate-html:
       runs-on: Ubuntu-latest
+      types:
+        - completes
 
       steps:
       - name: get-repo-code
