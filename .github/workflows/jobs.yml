@@ -1,13 +1,14 @@
 name: Jobs Test
 on: 
   workflow_run:
-  workflows: [First Workflow]
+    workflows: [First Workflow]
+    types:
+      - completes
+
 jobs:
     validate-html:
       runs-on: Ubuntu-latest
-      types:
-        - completes
-
+      
       steps:
       - name: get-repo-code
         uses: actions/checkout@v4
